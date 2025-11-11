@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suraksha Drishti - AI-powered safety system for women and children">
+    <title>Suraksha Drishti - AI Safety System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Suraksha Drishti</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#ai-demo" class="nav-link">AI Demo</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Suraksha Drishti</span>
+                </h1>
+                <p class="hero-subtitle">AI-Powered Safety Vision for Everyone</p>
+                <p class="hero-description">
+                    Empowering women and children with intelligent threat detection and real-time safety alerts using
+                    cutting-edge AI technology.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#ai-demo" class="btn btn-primary">
+                        <i class="fas fa-play-circle"></i> Try AI Demo
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-icon" style="top: 20%; left: 10%;"><i class="fas fa-shield-alt"></i></div>
+            <div class="floating-icon" style="top: 60%; left: 15%;"><i class="fas fa-user-shield"></i></div>
+            <div class="floating-icon" style="top: 30%; right: 10%;"><i class="fas fa-brain"></i></div>
+            <div class="floating-icon" style="top: 70%; right: 15%;"><i class="fas fa-bell"></i></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Key Features</h2>
+                <p class="section-subtitle">Advanced AI technology for comprehensive safety solutions</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Threat Detection</h3>
+                    <p>Advanced machine learning algorithms to detect potential threats in real-time and alert users
+                        immediately.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Real-Time Location Tracking</h3>
+                    <p>GPS-based location sharing with trusted contacts for immediate assistance during emergencies.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Emergency Alerts</h3>
+                    <p>One-touch SOS button to instantly notify emergency contacts and local authorities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Analysis</h3>
+                    <p>Computer vision technology to analyze surroundings and identify suspicious behavior patterns.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Integration</h3>
+                    <p>Seamless integration with smartphones and wearable devices for 24/7 protection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Safety Analytics</h3>
+                    <p>Detailed reports and insights to help identify safe zones and high-risk areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Demo Section -->
+    <section id="ai-demo" class="ai-demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Live CCTV Monitoring</h2>
+                <p class="section-subtitle">Real-time AI threat detection from CCTV camera feed</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-upload">
+                    <div class="cctv-controls">
+                        <h3><i class="fas fa-video"></i> CCTV Camera Feed</h3>
+                        <div class="camera-input-group">
+                            <label for="cameraUrl">Camera Stream URL (RTSP/HTTP):</label>
+                            <input type="text" id="cameraUrl" placeholder="rtsp://username:password@camera_ip:port/stream" 
+                                   value="rtsp://admin:admin@192.168.1.100:554/stream1">
+                            <small>Example: rtsp://admin:password@192.168.1.100:554/stream1</small>
+                        </div>
+                        <div class="control-buttons">
+                            <button class="btn btn-primary" id="startCCTV">
+                                <i class="fas fa-play"></i> Start Live Monitoring
+                            </button>
+                            <button class="btn btn-danger" id="stopCCTV" style="display: none;">
+                                <i class="fas fa-stop"></i> Stop Monitoring
+                            </button>
+                        </div>
+                        <div class="status-indicator" id="statusIndicator">
+                            <i class="fas fa-circle"></i> <span id="statusText">Ready to connect</span>
+                        </div>
+                    </div>
+                    <div class="demo-preview" id="demoPreview">
+                        <div class="preview-header">
+                            <h4><i class="fas fa-camera"></i> Live Feed</h4>
+                            <div class="recording-indicator" id="recordingIndicator" style="display: none;">
+                                <span class="rec-dot"></span> ANALYZING
+                            </div>
+                        </div>
+                        <div class="preview-content" id="previewContent">
+                            <canvas id="videoCanvas"></canvas>
+                            <div class="no-feed" id="noFeed">
+                                <i class="fas fa-video-slash"></i>
+                                <p>No camera feed connected</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="demo-results" id="demoResults">
+                    <h3><i class="fas fa-chart-bar"></i> Live Analysis Results</h3>
+                    <div class="results-content" id="resultsContent">
+                        <div class="result-item">
+                            <div class="result-label">Threat Level:</div>
+                            <div class="result-value" id="threatLevel">Waiting for feed...</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-label">Confidence:</div>
+                            <div class="result-value" id="confidence">--</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-label">Detected Objects:</div>
+                            <div class="result-value" id="detectedObjects">--</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-label">Last Updated:</div>
+                            <div class="result-value" id="lastUpdate">--</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-label">Frames Analyzed:</div>
+                            <div class="result-value" id="frameCount">0</div>
+                        </div>
+                        <div class="result-item full-width">
+                            <div class="result-label">Recommendation:</div>
+                            <div class="result-value" id="recommendation">Start monitoring to see recommendations</div>
+                        </div>
+                    </div>
+                    <div class="alert-box" id="alertBox" style="display: none;">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <strong>THREAT DETECTED!</strong>
+                        <p id="alertMessage"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="demo-info">
+                <div class="info-box">
+                    <i class="fas fa-info-circle"></i>
+                    <p><strong>🎥 Live CCTV Monitoring</strong> Connect your CCTV camera using RTSP or HTTP stream URL. 
+                    The AI analyzes video frames in real-time (every 2 seconds) for threat detection. 
+                    Make sure the API server is running: <code>cd Ai && python api_demo.py</code></p>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-shield-alt"></i>
+                    <p><strong>Supported Formats:</strong> RTSP (rtsp://), HTTP (http://), IP Camera streams. 
+                    For testing, you can use a webcam or demo video stream.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Suraksha Drishti</h2>
+                    <p>
+                        Suraksha Drishti (Safety Vision) is an innovative AI-powered safety system designed to protect
+                        women and children in cyberspace and the real world. Leveraging advanced machine learning
+                        algorithms and computer vision technology, our system provides real-time threat detection and
+                        emergency response capabilities.
+                    </p>
+                    <p>
+                        Our mission is to create a safer environment for everyone by combining cutting-edge technology
+                        with practical safety solutions. The system uses IoT devices, Raspberry Pi, and sophisticated AI
+                        models to monitor, detect, and respond to potential threats instantly.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>99.2%</h3>
+                            <p>Accuracy</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>&lt;2s</h3>
+                            <p>Response Time</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Protection</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have questions? We'd love to hear from you.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@surakshadrishti.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Emergency Hotline</h4>
+                            <p>+91 1234567890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>India</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-shield-alt"></i> Suraksha Drishti</h3>
+                    <p>Empowering safety through AI technology</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#ai-demo">AI Demo</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Suraksha Drishti. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

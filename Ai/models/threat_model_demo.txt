@@ -1,0 +1,2 @@
+Demo model for Raspberry Pi deployment
+Full TensorFlow model will be deployed in production
